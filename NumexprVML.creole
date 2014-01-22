@@ -1,5 +1,3 @@
-#summary Numexpr & Intel's VML
-
 = Introduction =
 
 Numexpr has support for Intel's VML in order to accelerate the evaluation of transcendental functions on Intel CPUs.  Here it is a small example on the kind of improvement you may get by using it.
