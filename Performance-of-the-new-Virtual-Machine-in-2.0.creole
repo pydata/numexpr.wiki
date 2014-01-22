@@ -1,5 +1,3 @@
-#summary Performance of the new virtual machine in numexpr 2.0
-
 = Introduction =
 
 Numexpr 2.0 leverages a new virtual machine completely based on the new ndarray iterator introduced in NumPy 1.6.  This represents a nice combination of the advantages of using the new iterator, while retaining the ability to avoid copies in memory as well as the multi-threading capabilities of the previous virtual machine (1.x series).
