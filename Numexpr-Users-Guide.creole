@@ -152,7 +152,7 @@ The next are the current supported set:
 
 === Notes ===
 
-    * `abs()` for complex inputs returns a {{{complex}}} output too.  This is a departure from !NumPy where a {{{float}}} is returned instead.  However, Numexpr is not flexible enough yet so as to allow this to happen.  Meanwhile, if you want to mimic !NumPy behaviour, you may want to select the real part via the {{{real}}} function (e.g. "real(abs(cplx))") or via the {{{real}}} selector (e.g. "abs(cplx).real").
+    * `abs()` for complex inputs returns a {{{complex}}} output too.  This is a departure from NumPy where a {{{float}}} is returned instead.  However, Numexpr is not flexible enough yet so as to allow this to happen.  Meanwhile, if you want to mimic NumPy behaviour, you may want to select the real part via the {{{real}}} function (e.g. "real(abs(cplx))") or via the {{{real}}} selector (e.g. "abs(cplx).real").
 
 
 More functions can be added if you need them.
@@ -231,7 +231,7 @@ to use some additional functions for controlling its use. These are:
 
 == Credits ==
 
-`Numexpr` was initially written by David Cooke, and extended to more types by Tim Hochberg.  Francesc Alted contributed support for boolean types, single precision floating point types, efficient strided and unaligned array operations and multi-threading code. Ivan Vilata contributed support for strings.  Gregor Thalhammer implemented the support for Intel VML (Vector Math Library).  Mark Wiebe added support for the new iterator in !NumPy, which allows for better performance in more scenarios (like broadcasting, fortran-ordered or non-native byte orderings).  Gaëtan de Menten contributed important bug fixes and speed enhancements.  Antonio Valentino contributed the port for Python 3.
+`Numexpr` was initially written by David Cooke, and extended to more types by Tim Hochberg.  Francesc Alted contributed support for boolean types, single precision floating point types, efficient strided and unaligned array operations and multi-threading code. Ivan Vilata contributed support for strings.  Gregor Thalhammer implemented the support for Intel VML (Vector Math Library).  Mark Wiebe added support for the new iterator in NumPy, which allows for better performance in more scenarios (like broadcasting, fortran-ordered or non-native byte orderings).  Gaëtan de Menten contributed important bug fixes and speed enhancements.  Antonio Valentino contributed the port for Python 3.
 
 
 == License ==
