@@ -6,7 +6,7 @@ Numexpr has support for Intel's VML (included in Intel's MKL) in order to accele
 
 Firstly, we are going to exercise how MKL performs when computing a couple of simple expressions.  One is a pure algebraic one: {{{2*y + 4*x}}} and the other contains transcendental functions: {{{sin(x)**2 + cos(y)**2}}}.
 
-For this, we are going to use [[https://github.com/pydata/numexpr/blob/master/bench/vml_timing2.py|this code]].  I ran this benchmark on a Intel i5-3380M CPU @ 2.90GHz. Here are the results when not using MKL:
+For this, we are going to use [[this code | https://github.com/pydata/numexpr/blob/master/bench/vml_timing2.py]].  I ran this benchmark on a Intel i5-3380M CPU @ 2.90GHz. Here are the results when not using MKL:
 
 {{{
 NumPy version: 1.7.1
