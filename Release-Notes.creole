@@ -1,6 +1,14 @@
 = Release notes for Numexpr series =
 
 
+== Changes from 2.2.2 to 2.3 ==
+
+ * Site has been migrated to https://github.com/pydata/numexpr.  All new tickets and PR should be directed there.
+
+ * [ENH] A `conj()` function for computing the conjugate of complex arrays has been added.  Thanks to David Menéndez.  See PR #125.
+
+ * [FIX] Fixed a DeprecationWarning derived of using oa_ndim == 0 andop_axes == NULL in NpyIter_AdvancedNew().  Thanks to Mark Wiebe for advise on how to fix this properly.
+
 == Changes from 2.2.1 to 2.2.2 ==
 
  * The `copy_args` argument of `NumExpr` function has been brought  lack.  This has been mainly necessary for compatibility with `PyTables < 3.0`, which I decided to continue to support.  Fixed #115.
