@@ -1,8 +1,38 @@
 = Introduction =
 
-Numexpr has support for Intel's VML in order to accelerate the evaluation of transcendental functions on Intel CPUs.  Here it is a small example on the kind of improvement you may get by using it.
+Numexpr has support for Intel's VML (included in Intel's MKL) in order to accelerate the evaluation of transcendental functions on Intel CPUs.  Here it is a small example on the kind of improvement you may get by using it.
 
-= Some benchmarks =
+= A first benchmark =
+
+Firstly, we are going to exercise how MKL performs when computing a couple of simple expressions.  One is a pure algebraic one: {{{2*y + 4*x}}} and the other contains transcendental functions: {{{sin(x)**2 + cos(y)**2}}}.
+
+For this, we are going to use [[https://github.com/pydata/numexpr/blob/master/bench/vml_timing2.py|this code]].  I ran this benchmark on a Intel i5-3380M CPU @ 2.90GHz. Here are the results when not using MKL:
+
+{{{
+NumPy version: 1.7.1
+Time for an algebraic expression:     1.487 s / 1.503 GB/s
+Time for a transcendental expression: 3.985 s / 0.561 GB/s
+Numexpr version: 2.3. Using MKL: False
+Time for an algebraic expression:     0.183 s / 12.242 GB/s
+Time for a transcendental expression: 1.147 s / 1.948 GB/s
+}}}  
+
+And now, using MKL:
+
+{{{
+NumPy version: 1.7.1
+Time for an algebraic expression:     1.414 s / 1.581 GB/s
+Time for a transcendental expression: 4.022 s / 0.556 GB/s
+Numexpr version: 2.3. Using MKL: True
+Time for an algebraic expression:     0.197 s / 11.358 GB/s
+Time for a transcendental expression: 0.452 s / 4.940 GB/s
+}}}
+
+As you can see, numexpr using MKL can be up to 2.5x faster than with using it for the case of the transcendental expression.  Also, you can notice that the pure algebraic expression is not accelerated at all.  This is completely expected, as the MKL is offering accelerations for cpu-bounded functions (sin, cos, tan, exp, log, sinh...) and not pure multiplications or adds.
+
+Finally, note how numexpr+MKL can be up to 9x faster than using a pure NumPy solution.  And this was using a processor with just a couple of cores; you should expect more speedup as you throw more cores at that.
+
+= More benchmarks (older) =
 
 Numexpr & VML can both use several threads for doing computations.  Let's see how performance improves by using 1 or 2 threads on a 2-core Intel CPU (Core2 E8400 @ 3.00GHz).
 
