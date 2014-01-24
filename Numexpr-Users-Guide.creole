@@ -146,6 +146,7 @@ The next are the current supported set:
     * *{exp,expm1}(float|complex): float|complex* -- exponential and exponential minus one.
     * *sqrt(float|complex): float|complex* -- square root.
     * *abs(float|complex): float|complex*  -- absolute value.
+    * *conj(complex): complex* -- conjugate value.
     * *{real,imag}(complex): float* -- real or imaginary part of complex.
     * *complex(float, float): complex* -- complex from real and imaginary parts.
 
