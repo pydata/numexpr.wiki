@@ -149,6 +149,7 @@ The next are the current supported set:
     * *conj(complex): complex* -- conjugate value.
     * *{real,imag}(complex): float* -- real or imaginary part of complex.
     * *complex(float, float): complex* -- complex from real and imaginary parts.
+    * *contains(str, str): bool* -- returns True for every string in `op1` that contains `op2`.
 
 === Notes ===
 
