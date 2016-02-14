@@ -1,5 +1,9 @@
 Numexpr is extremely valuable in scientific computing for memory-bound applications because it allows consecutive operations to be executed in cache-sized blocks, using full multi-threading. However, Numexpr uses 1-byte `signed chars` as the word for the virtual machine. This imposes severe limits on the number of operations that can be enumerated within the 127 available numbers. As such, the only data types previously available were: `bool`, `int32`, `int64`, `float32`, `float64`, `complex128`, and `string8`. Changing to `unsigned chars` permits 255 operations, but this only allows for about 1-2 more data types.
 
+Branch is currently at:
+
+https://github.com/robbmcleod/numexpr/tree/numexpr-3.0
+
 Therefore the virtual machine was re-written to operate on 4-byte words (i.e. `int32`s), which is now the prototype for the `numexpr-3.0` branch. The instructions are now passed in as Python `bytearray` and signatures as a `tuple`/`list`, rather than Python strings, which allows for null characters in the instructions. The words are then constructed in C by byte shifting. This implies there are over 4 billion possible op-codes, which "should be enough for anybody." I also considered using `UTF-32` words but this looked to cause problems between Python 2.7 and 3+. 
 
 Now types are encoded by up to four-characters, which allows separation of the type's kind (`bool, integer, float, complex, string`) from its byte-order.  That is, 
