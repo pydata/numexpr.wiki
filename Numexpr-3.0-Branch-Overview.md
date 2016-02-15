@@ -23,7 +23,6 @@ The status of the `numexpr-3.0` branch at present (14-Feb-2016) is as follows: t
 
 The TODO list is as follows:
 
-1. Convert from distutils to setuptools, to enable more easy distribution options.
 2. Test the use of templates, probably starting with the complex function set (essentially merging `complex_functions.hpp` and `complexf_functions.hpp`), in combination with the heavy use of macros in Numexpr, to reduce the amount of hand-written code needed to introduce new data types. My goal is to have 3-4 function sets: one for ints, one for floats, and one for complex, and potentially one for strings, that are templated so they can operate on any byte-order.
 3. Casting rules should, going forward, match those as numpy, as much as is reasonably possible. This must be done concurrently with adding the missing data types.
 4. The list of operation codes in opcode.hpp should be procedurally generated using Python by distutils before compilation. This will, in conjunction with templates, reduce the large amount of hand-editing done to add functions or types.
