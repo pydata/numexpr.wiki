@@ -179,6 +179,8 @@ RuntimeError: invalid program: reduction operations must occur last
 
   * *evaluate(expression, local_dict=None, global_dict=None, optimization='aggressive', truediv='auto')*:  Evaluate a simple array expression element-wise.  See examples above.
 
+  * *re_evaluate(local_dict=None)*:  Re-evaluate the last array expression without any check.  This is meant for accelerating loops that are re-evaluating the same expression repeatedly without changing anything else than the operands.  If unsure, use evaluate() which is safer.
+
   * *test()*:  Run all the tests in the test suite.
 
   * *print_versions()*:  Print the versions of software that numexpr relies on.
