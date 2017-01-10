@@ -70,7 +70,7 @@ function's frame (through the use of `sys._getframe()`).
 Alternatively, they can be specified using the `local_dict` or
 `global_dict` arguments, or passed as keyword arguments.
 
-The `optimization` parameter can take the values 'moderate' or 'aggressive'.  'moderate' means that no optimization is made that can affect precision at all.  'aggressive' (the default) means that the expression can be rewritten in a way that precision *could* be affected, but normally very little.  For example, in 'aggressive' mode, the transformation 'x**3' -> 'x*x*x' is made, but not in 'moderate' mode.
+The `optimization` parameter can take the values 'moderate' or 'aggressive'.  'moderate' means that no optimization is made that can affect precision at all.  'aggressive' (the default) means that the expression can be rewritten in a way that precision *could* be affected, but normally very little.  For example, in 'aggressive' mode, the transformation `x**3` -> `x*x*x` is made, but not in 'moderate' mode.
 
 The `truediv` parameter specifies whether the division is a 'floor division' (False) or a 'true division' (True).  The default is the value of `__future__.division` in the interpreter.  See PEP 238 for details.
 
