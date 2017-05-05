@@ -191,7 +191,7 @@ RuntimeError: invalid program: reduction operations must occur last
 
   * *detect_number_of_cores()*: Detects the number of cores on a system.
 
-*Note on the initial number of threads:* The initial number of threads will be set to the number of cores detected in the system or 8, whichever is *lower*. The `NUMEXPR_MUM_THREADS` environment variable is also honored at initialization time and, if defined, the initial number of threads will be set to this value instead.  Because of internal limitations, the number of threads cannot be larger than 4096 (there is an internal protection for this).
+*Note on the initial number of threads:* The initial number of threads will be set to the number of cores detected in the system or 8, whichever is *lower*. The `NUMEXPR_MUM_THREADS` environment variable is also honored at initialization time and, if defined, the initial number of threads will be set to this value instead.  Alternatively, the `OMP_NUM_THREADS` environment variable is also honored, but beware because that might affect to other OpenMP applications too. Finally, and because of internal limitations, the number of threads cannot be larger than 4096 (there is an internal protection for this).
 
 
 ==Intel's VML specific support routines ==
