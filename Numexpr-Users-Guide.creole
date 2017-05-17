@@ -2,9 +2,7 @@
 
 The `numexpr` package supplies routines for the fast evaluation of
 array expressions elementwise by using a vector-based virtual
-machine. It's comparable to SciPy's [http://www.scipy.org/Weave weave]
-package, but doesn't require a separate compile step of C or C++
-code.
+machine.
 
 Using it is simple:
 
@@ -21,8 +19,8 @@ array([ 0,  8, 16, 24, 32, 40, 48, 56, 64, 72])
 
 == Building ==
 
-`Numexpr` requires [http://python.org/ Python] 2.5 or greater, and
-[http://numpy.scipy.org/ NumPy] 1.6 or greater.  It's built in the
+`Numexpr` requires [Python](http://python.org) 2.6 or greater, and
+[NumPy](http://numpy.scipy.org) 1.6 or greater.  It's built in the
 standard Python way:
 
 {{{
@@ -239,4 +237,4 @@ to use some additional functions for controlling its use. These are:
 
 == License ==
 
-Numexpr is distributed under the [http://www.opensource.org/licenses/mit-license.php MIT] license.
+Numexpr is distributed under the [MIT](http://www.opensource.org/licenses/mit-license.php) license.
