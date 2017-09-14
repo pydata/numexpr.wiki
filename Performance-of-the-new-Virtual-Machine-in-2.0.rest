@@ -1,0 +1,1 @@
+The details of the new features in version 2.0 of the NumExpr virtual machine have been moved to `http://numexpr.readthedocs.io/en/latest/vm2.html <http://numexpr.readthedocs.io/en/latest/vm2.html>`_.
