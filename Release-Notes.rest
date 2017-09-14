@@ -1,0 +1,1 @@
+The release notes have been moved to `http://numexpr.readthedocs.io/en/latest/release_notes.html <http://numexpr.readthedocs.io/en/latest/release_notes.html>`_.
