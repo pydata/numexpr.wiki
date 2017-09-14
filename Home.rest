@@ -1,0 +1,1 @@
+Documentation for NumExpr has moved to `numexpr.readthedocs.io <http://numexpr.readthedocs.io/en/latest/>`_.
